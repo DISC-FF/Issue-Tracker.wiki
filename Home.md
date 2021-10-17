@@ -1,1 +1,1 @@
-[See Here](https://firefriendly.fandom.com/f "Discuss Everything About DISC-FF Wiki | Fandom")
+# **[See Here](https://firefriendly.fandom.com/f "Discuss Everything About DISC-FF Wiki | Fandom")**
